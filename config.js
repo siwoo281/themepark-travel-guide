@@ -1,4 +1,4 @@
-// 마지막 업데이트: 2026-12-09T05:19:32.889926
+// 마지막 업데이트: 2026-12-10T09:11:55.293679
 // ===== 설정 파일 =====
 
 const CONFIG = {
@@ -1807,11 +1807,14 @@ CONFIG.TICKET_PRICES_UPDATED_AT = "2026-12-07T02:15:06.204288";
 CONFIG.TICKET_PRICES_UPDATED_AT = "2026-12-08T06:59:35.991792";
 
 // 자동 티켓 가격 (KRW) - 자동 생성, 수정 금지
-CONFIG.TICKET_PRICES = {
-  "everland": 33000,
-  "disneyland-tokyo": 89000,
-  "universal-osaka": 76300
-};
 CONFIG.TICKET_PRICES_UPDATED_AT = "2026-12-09T05:19:32.889926";
+
+// 자동 티켓 가격 (KRW) - 자동 생성, 수정 금지
+CONFIG.TICKET_PRICES = {
+  "everland": 34500,
+  "disneyland-tokyo": 76000,
+  "universal-osaka": 73100
+};
+CONFIG.TICKET_PRICES_UPDATED_AT = "2026-12-10T09:11:55.293679";
 
 window.CONFIG = CONFIG;
